@@ -1625,6 +1625,49 @@ blockquote-title {
   padding-top: 35px;
   padding-bottom: 30px;
 }
+.blog-content-wrapper.blog-card-grid .blog-thumb,
+.blog-content-wrapper.blog-card-grid .blog-thumb a {
+  display: block;
+  margin: 0;
+}
+.blog-content-wrapper.blog-card-grid .blog-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.blog-content-wrapper.blog-card-grid .blog-item .blog-content p {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+@media only screen and (min-width: 768px) {
+  .blog-content-wrapper.blog-card-grid .row > [class*="col-"] {
+    display: flex;
+  }
+  .blog-content-wrapper.blog-card-grid .blog-item {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+  }
+  .blog-content-wrapper.blog-card-grid .blog-item .blog-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+  }
+  .blog-content-wrapper.blog-card-grid .blog-item .blog-content h2 {
+    min-height: 2.8em;
+  }
+  .blog-content-wrapper.blog-card-grid .blog-item .blog-content p {
+    flex: 1 1 auto;
+    margin-bottom: 0;
+  }
+  .blog-content-wrapper.blog-card-grid .blog-item .blog-content .blog-meta {
+    margin-top: auto;
+    padding-top: 20px;
+  }
+}
 .blog-content-wrapper.blog-list .blog-item .blog-content {
   padding-top: 25px;
   padding-bottom: 20px;
